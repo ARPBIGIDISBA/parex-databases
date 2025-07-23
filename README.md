@@ -54,7 +54,7 @@ Each database subfolder contains a `VERSION.txt` file detailing the origin, vers
 
 If you use this repository in your work, please cite the main PaREx article:
 
-> López-Causapé C, Bonet M, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Journal/preprint, year].
+> López-Causapé C, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Journal/preprint, year].
 
 ---
 
