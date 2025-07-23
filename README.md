@@ -7,7 +7,7 @@ This repository includes the reference sequences, curated allele collections, an
 ---
 
 ## 📁 Repository structure
-
+```
 parex-databases/
 ├── oprD/
 │   ├── nucleotide/
@@ -21,7 +21,7 @@ parex-databases/
 │   └── Pseudomonas_aeruginosa_PAO1_107.gbk
 ├── LICENSE
 └── README.md
-
+```
 ---
 
 ## 📚 Contents
