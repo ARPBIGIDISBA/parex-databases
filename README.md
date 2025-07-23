@@ -10,18 +10,17 @@ This repository includes the reference sequences, curated allele collections, an
 
 parex-databases/
 ├── oprD/
-│ ├── nucleotide/
-│ ├── protein/
-│ └── VERSION.txt
+│   ├── nucleotide/
+│   ├── protein/
+│   └── VERSION.txt
 ├── PDC/
-│ ├── PDCs_seq/
-│ └── VERSION.txt
+│   ├── PDCs_seq/
+│   └── VERSION.txt
 ├── snippy/
-│ ├── GENES_POL.xlsx
-│ └── Pseudomonas_aeruginosa_PAO1_107.gbk
+│   ├── GENES_POL.xlsx
+│   └── Pseudomonas_aeruginosa_PAO1_107.gbk
 ├── LICENSE
 └── README.md
-
 
 ---
 
