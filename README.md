@@ -1,14 +1,43 @@
-# parex-databases
-PaREx-databases is a companion repository to the PaREx pipeline, providing all required curated reference datasets for the automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences. It includes:
 
-A comprehensive collection of PDC (AmpC) alleles, annotated with known and putative resistance-associated mutations.
+---
 
-Reference OprD porin sequences from multiple P. aeruginosa strains for structural integrity assessment.
+## 📚 Contents
 
-A curated list of 221 chromosomal resistance-related genes used in variant calling and mutational profiling.
+- **PDC database** (`db_pdc/`):  
+  FASTA-formatted PDC allele sequences from the NCBI Pathogen Detection Reference Gene Catalog (accessed 2025-06-03) and curated mutation annotations.
 
-A database of over 5,000 naturally occurring polymorphisms to filter non-resistance-associated mutations.
+- **OprD reference database** (`db_oprd/`):  
+  Reference sequences from PAO1, LESB58, UCBP-PA14, MTB-1, FRD1, and F23197 strains for integrity assessment of the *oprD* gene.
 
-Supporting metadata and version files for traceability and reproducibility.
+- **Snippy gene list** (`snippy_gene_list/`):  
+  Text file listing the 221 chromosomal genes analyzed by Snippy for mutation-driven resistance. Includes metadata fields.
 
-This repository ensures consistency across analyses and facilitates transparent, version-controlled reference data for all users of the PaREx pipeline.
+- **Polymorphisms database** (`polymorphisms/`):  
+  List of >5,000 naturally occurring polymorphisms curated from 100 wild-type strains. Used to filter out non-resistance SNPs.
+
+---
+
+## 🔄 Versioning
+
+Each database folder contains a `VERSION.txt` file with update information. Changes are tracked via Git and semantic versioning. Refer to tags/releases in this repository to link a specific analysis version with a database snapshot.
+
+---
+
+## 📖 How to cite
+
+If you use this database in your research, please cite the main PaREx article:
+
+> López-Causapé C, Bonet M, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Preprint/Journal name, Year].
+
+---
+
+## 🔗 Related repositories
+
+- [PaREx pipeline](https://github.com/ARPBIG/PaREx)
+- [PDC Analyzer Web Tool](URL_if_applicable)
+
+---
+
+## 📄 License
+
+This repository is distributed under the [CC BY-NC-ND 4.0 License](http://creativecommons.org/licenses/by-nc-nd/4.0/).
