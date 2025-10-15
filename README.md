@@ -1,6 +1,6 @@
 # PaREx-databases
 
-**PaREx-databases** is a companion repository to the [PaREx pipeline](https://github.com/ARPBIG/PaREx), providing curated reference data for the automated resistome analysis of *Pseudomonas aeruginosa* from whole-genome sequencing (WGS) data.
+**PaREx-databases** is a companion repository to the [PaREx ](https://github.com/ARPBIGIDISBA/PaREx), providing curated reference data for the automated resistome analysis of *Pseudomonas aeruginosa* from whole-genome sequencing (WGS) data.
 
 This repository includes the reference sequences, curated allele collections, and gene lists required to detect acquired and mutational resistance determinants, with a focus on the analysis of *oprD* and *ampC (PDC)* alleles, as well as SNV-based resistome characterization.
 
@@ -19,6 +19,9 @@ parex-databases/
 ├── snippy/
 │   ├── GENES_POL.xlsx
 │   └── Pseudomonas_aeruginosa_PAO1_107.gbk
+├── resfinder/
+│   ├── VERSION.txt
+│   └── INTRINSIC_RESISTANCE_GENES.txt
 ├── LICENSE
 └── README.md
 ```
@@ -44,6 +47,14 @@ Resources used for mutational resistome profiling with Snippy:
 
 ---
 
+### `resfinder/`
+Resources used for mutational resistome profiling with ResFinder:
+- `VERSION.txt`: Metadata and source version information.
+- `INTRINSIC_RESISTANCE_GENES.txt`: List of intrinsic resistance genes in *Pseudomonas aeruginosa*.
+
+---
+
+
 ## 🔄 Versioning
 
 Each database subfolder contains a `VERSION.txt` file detailing the origin, version, and curation process of the sequences or annotations. For reproducibility, specific versions of these datasets should be cited or tagged in releases.
@@ -57,6 +68,10 @@ If you use this repository in your work, please cite the main PaREx article:
 > López-Causapé C, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Journal/preprint, year].
 
 ---
+
+## update the databases
+To update the databases, please follow the instructions provided in the respective `VERSION.txt` files within each subfolder
+
 
 ## 🔗 Related resources
 

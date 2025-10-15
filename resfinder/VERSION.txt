@@ -1,0 +1,5 @@
+PDC Database Version: 2025-10-15
+Curated by: ARPBIG Group
+
+Description:
+This database includes the resfinder filter output for intrinsic resistance genes

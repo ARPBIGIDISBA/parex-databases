@@ -1,0 +1,5 @@
+PDC Database Version: 2025-10-15
+Curated by: ARPBIG Group
+
+Description:
+Resfinder genes polymorphism in the Excel file and PAO1
