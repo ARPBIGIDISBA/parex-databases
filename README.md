@@ -1,40 +1,66 @@
+# PaREx-databases
 
+**PaREx-databases** is a companion repository to the [PaREx pipeline](https://github.com/ARPBIG/PaREx), providing curated reference data for the automated resistome analysis of *Pseudomonas aeruginosa* from whole-genome sequencing (WGS) data.
+
+This repository includes the reference sequences, curated allele collections, and gene lists required to detect acquired and mutational resistance determinants, with a focus on the analysis of *oprD* and *ampC (PDC)* alleles, as well as SNV-based resistome characterization.
+
+---
+
+## 📁 Repository structure
+```
+parex-databases/
+├── oprD/
+│   ├── nucleotide/
+│   ├── protein/
+│   └── VERSION.txt
+├── PDC/
+│   ├── PDCs_seq/
+│   └── VERSION.txt
+├── snippy/
+│   ├── GENES_POL.xlsx
+│   └── Pseudomonas_aeruginosa_PAO1_107.gbk
+├── LICENSE
+└── README.md
+```
 ---
 
 ## 📚 Contents
 
-- **PDC database** (`db_pdc/`):  
-  FASTA-formatted PDC allele sequences from the NCBI Pathogen Detection Reference Gene Catalog (accessed 2025-06-03) and curated mutation annotations.
+### `oprD/`
+Reference sequences used to assess the structural integrity of the *oprD* gene using BLAST+:
+- `nucleotide/`: Contains nucleotide sequences from reference *P. aeruginosa* strains (PAO1, LESB58, PA14, etc.).
+- `protein/`: Contains translated OprD protein sequences for further analysis.
+- `VERSION.txt`: Metadata and source version information.
 
-- **OprD reference database** (`db_oprd/`):  
-  Reference sequences from PAO1, LESB58, UCBP-PA14, MTB-1, FRD1, and F23197 strains for integrity assessment of the *oprD* gene.
+### `PDC/`
+Curated Pseudomonas-derived cephalosporinase (PDC) allele collection and mutation annotations:
+- `PDCs_seq/`: FASTA-formatted sequences of known and novel PDC alleles.
+- `VERSION.txt`: Source information, database version, and curation details.
 
-- **Snippy gene list** (`snippy_gene_list/`):  
-  Text file listing the 221 chromosomal genes analyzed by Snippy for mutation-driven resistance. Includes metadata fields.
-
-- **Polymorphisms database** (`polymorphisms/`):  
-  List of >5,000 naturally occurring polymorphisms curated from 100 wild-type strains. Used to filter out non-resistance SNPs.
+### `snippy/`
+Resources used for mutational resistome profiling with Snippy:
+- `GENES_POL.xlsx`: Curated list of 221 chromosomal resistance genes and known polymorphisms.
+- `Pseudomonas_aeruginosa_PAO1_107.gbk`: Reference genome used for variant calling.
 
 ---
 
 ## 🔄 Versioning
 
-Each database folder contains a `VERSION.txt` file with update information. Changes are tracked via Git and semantic versioning. Refer to tags/releases in this repository to link a specific analysis version with a database snapshot.
+Each database subfolder contains a `VERSION.txt` file detailing the origin, version, and curation process of the sequences or annotations. For reproducibility, specific versions of these datasets should be cited or tagged in releases.
 
 ---
 
 ## 📖 How to cite
 
-If you use this database in your research, please cite the main PaREx article:
+If you use this repository in your work, please cite the main PaREx article:
 
-> López-Causapé C, Bonet M, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Preprint/Journal name, Year].
+> López-Causapé C, et al. *PaREx: an open-source pipeline for automated resistome analysis of Pseudomonas aeruginosa whole-genome sequences*. [Journal/preprint, year].
 
 ---
 
-## 🔗 Related repositories
+## 🔗 Related resources
 
-- [PaREx pipeline](https://github.com/ARPBIG/PaREx)
-- [PDC Analyzer Web Tool](URL_if_applicable)
+- [PaREx pipeline (main repo)](https://github.com/ARPBIG/PaREx)
 
 ---
 
