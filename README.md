@@ -70,8 +70,7 @@ If you use this repository in your work, please cite the main PaREx article:
 ---
 
 ## update the databases
-To update the databases, please follow the instructions provided in the respective `VERSION.txt` files within each subfolder
-
+``` git pull ```
 
 ## 🔗 Related resources
 
