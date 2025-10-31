@@ -9,6 +9,9 @@ This repository includes the reference sequences, curated allele collections, an
 ## 📁 Repository structure
 ```
 parex-databases/
+├── gene_absence/
+│   ├── fasta_sequences/
+│   └── VERSION.txt
 ├── oprD/
 │   ├── nucleotide/
 │   ├── protein/
@@ -29,6 +32,11 @@ parex-databases/
 
 ## 📚 Contents
 
+### `gene_absence/`
+Reference sequences used for gene deletion detection in the new *Pa*REx gene absence module:
+- `fasta_sequences/`: Contains reference sequences for genes PA2023 and PA4514
+- `VERSION.txt`: Version and strain information.
+
 ### `oprD/`
 Reference sequences used to assess the structural integrity of the *oprD* gene using BLAST+:
 - `nucleotide/`: Contains nucleotide sequences from reference *P. aeruginosa* strains (PAO1, LESB58, PA14, etc.).
@@ -44,8 +52,6 @@ Curated Pseudomonas-derived cephalosporinase (PDC) allele collection and mutatio
 Resources used for mutational resistome profiling with Snippy:
 - `GENES_POL.xlsx`: Curated list of 221 chromosomal resistance genes and known polymorphisms.
 - `Pseudomonas_aeruginosa_PAO1_107.gbk`: Reference genome used for variant calling.
-
----
 
 ### `resfinder/`
 Resources used for mutational resistome profiling with ResFinder:

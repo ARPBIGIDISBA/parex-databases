@@ -1,0 +1,24 @@
+GENE ABSENCE Reference Database Version: 2025-11-31
+Curated by: ARPBIG Group
+
+Description:
+Folder description:
+- fasta_sequences:
+    - gene_name
+    - gene_name_extra
+
+
+
+
+Strains included now:
+- PA2023
+- PA2023_extra:
+    -PA2018/PA2019/PA2020
+- PA4514
+
+
+
+Purpose:
+Used by the gene_absense module of Parex to detect deleted genes.
+
+Maintainers: Carla Lopez Causape, Matias Bonet
