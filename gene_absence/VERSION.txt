@@ -15,6 +15,7 @@ Strains included now:
 - PA2023_extra:
     -PA2018/PA2019/PA2020
 - PA4514
+    -PA4522
 
 
 
