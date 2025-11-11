@@ -1,0 +1,24 @@
+oprD database: 2025-04-11
+Curated by: ARPBIG Group
+
+
+Folder structure
+- nucleotide
+- protein 
+
+Filename structure 
+{oprd\_<Locus/Aislante>\_\text{<Tipo de secuencia>}.{fasta}}
+
+Lista de Locus
+
+F23197
+FRD1
+LESB58
+MTB1
+PA14
+PAO1
+
+Purpose:
+Used by the oprD module of Parex.
+
+Maintainers: Carla Lopez Causape, Matias Bonet

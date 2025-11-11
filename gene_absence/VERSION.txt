@@ -1,4 +1,4 @@
-GENE ABSENCE Reference Database Version: 2025-11-31
+GENE ABSENCE Reference Database Version: 2025-04-11
 Curated by: ARPBIG Group
 
 Description:
@@ -8,14 +8,11 @@ Folder description:
     - gene_name_extra
 
 
-
-
 Strains included now:
 - PA2023
 - PA2023_extra:
     -PA2018/PA2019/PA2020
-- PA4514
-    -PA4522
+-PA4522
 
 
 
