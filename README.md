@@ -12,6 +12,10 @@ parex-databases/
 ├── gene_absence/
 │   ├── fasta_sequences/
 │   └── VERSION.txt
+├── piuAD/
+│   ├── nucleotide/
+│   ├── protein/
+│   └── VERSION.txt
 ├── oprD/
 │   ├── nucleotide/
 │   ├── protein/
@@ -36,6 +40,11 @@ parex-databases/
 Reference sequences used for gene deletion detection in the new *Pa*REx gene absence module:
 - `fasta_sequences/`: Contains reference sequences for genes PA2023 and PA4514
 - `VERSION.txt`: Version and strain information.
+
+### `piuAD/`
+Reference sequences used to assess the structural integrity of the *piuA* and *piuD* genes using BLAST+:
+- `nucleotide/`: piuA and piuD nucleotide sequences from reference *P. aeruginosa*
+- `protein/`: Translated PiuA and PiuD protein sequences for further analysis.
 
 ### `oprD/`
 Reference sequences used to assess the structural integrity of the *oprD* gene using BLAST+:
