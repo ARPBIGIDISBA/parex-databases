@@ -23,6 +23,7 @@ parex-databases/
 ├── PDC/
 │   ├── PDCs_seq/
 │   └── VERSION.txt
+│   └── PDC-1nt.fasta
 ├── snippy/
 │   ├── GENES_POL.xlsx
 │   └── Pseudomonas_aeruginosa_PAO1_107.gbk
@@ -56,6 +57,7 @@ Reference sequences used to assess the structural integrity of the *oprD* gene u
 Curated Pseudomonas-derived cephalosporinase (PDC) allele collection and mutation annotations:
 - `PDCs_seq/`: FASTA-formatted sequences of known and novel PDC alleles.
 - `VERSION.txt`: Source information, database version, and curation details.
+- `PDC-1nt.fasta`: Nucleotide sequences of PDC alleles for nucleotide-based analyses.
 
 ### `snippy/`
 Resources used for mutational resistome profiling with Snippy:
