@@ -57,7 +57,7 @@ Resources used for mutational resistome profiling with ResFinder:
 ---
 
 
-## 🔄 Versioning
+## Versioning
 
 Each subfolder contains a `VERSION.txt` file detailing the origin, version, and curation process of the sequences or annotations. For reproducibility, specific versions of these datasets should be cited or tagged in releases.
 
@@ -66,14 +66,14 @@ Each subfolder contains a `VERSION.txt` file detailing the origin, version, and 
 ## Command to update the databases
 ``` git pull ```
 
-## 📖 How to cite
+## How to cite
 
 If you use this repository in your work, please cite the following:
 
 > López-Causapé C, et al. *Pa*REx: an open-source pipeline for the automated analysis of Pseudomonas aeruginosa resistomes from whole-genome sequences. Antimicrob Agents Chemother. 2026; in press.
 ---
 
-## 📄 License
+## License
 
 This repository is distributed under the [CC BY-NC-ND 4.0 License](http://creativecommons.org/licenses/by-nc-nd/4.0/).
 
