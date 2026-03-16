@@ -70,7 +70,7 @@ Each subfolder contains a `VERSION.txt` file detailing the origin, version, and 
 
 If you use this repository in your work, please cite the following:
 
-> López-Causapé C, et al. *Pa*REx: an open-source pipeline for the automated analysis of Pseudomonas aeruginosa resistomes from whole-genome sequences. Antimicrob Agents Chemother. 2026; in press.
+> López-Causapé C, et al. *Pa*REx: an open-source pipeline for the automated analysis of Pseudomonas aeruginosa resistomes from whole-genome sequences. Antimicrob Agents Chemother 0:e01326-25.https://doi.org/10.1128/aac.01326-25
 ---
 
 ## License
