@@ -3,3 +3,6 @@ Curated by: ARPBIG Group
 
 Description:
 This database includes all Pseudomonas-derived cephalosporinase (PDC) allele variants retrieved from the NCBI Pathogen Detection Reference Gene Catalog as of June 3rd, 2025. 
+
+Changelog:
+- 2026-11-30: removed stray blank lines from PDC-19a, PDC-21a, PDC-641 and PDC-642 (sequences unchanged).

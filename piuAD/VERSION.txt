@@ -1,0 +1,18 @@
+piuA/D database: 2025-04-11
+Curated by: ARPBIG Group
+
+Folder structure
+- nucleotide
+- protein 
+
+Filename structure 
+{<Locus>_<gene>.{fasta}}
+
+Lista de Locus
+PA4514_piuA
+PALES_48941_piuD
+
+Purpose:
+Used by the piuA or piuD analysis module of Parex.
+
+Maintainers: Carla Lopez Causape, Matias Bonet

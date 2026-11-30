@@ -16,14 +16,19 @@ parex-databases/
 │   └── VERSION.txt
 ├── PDC/
 │   ├── PDCs_seq/
+│   ├── PDC-1nt.fasta
 │   └── VERSION.txt
-│   └── PDC-1nt.fasta
+├── piuAD/
+│   ├── nucleotide/
+│   ├── protein/
+│   └── VERSION.txt
 ├── snippy/
 │   ├── GENES_POL.xlsx
-│   └── Pseudomonas_aeruginosa_PAO1_107.gbk
+│   ├── Pseudomonas_aeruginosa_PAO1_107.gbk
+│   └── VERSION.txt
 ├── resfinder/
 │   ├── VERSION.txt
-│   └── INTRINSIC_RESISTANCE_GENES.txt
+│   └── INTRINSIC_PAER_GENES.txt
 ├── LICENSE
 └── README.md
 ```
@@ -45,6 +50,11 @@ Curated Pseudomonas-derived cephalosporinase (PDC) allele database:
 - `PDCs_seq/`: FASTA-formatted sequences of PDC alleles.
 - `PDC-1nt.fasta`: Nucleotide sequences of PDC alleles for nucleotide-based analyses.
 
+### `piuAD/`
+Reference sequences used to type the siderophore receptor genes *piuA*/*piuD* with BLAST+:
+- `nucleotide/`: Nucleotide sequences of *piuA* (PA4514) and *piuD* (PALES_48941).
+- `protein/`: Protein sequences of *piuA* (PA4514) and *piuD* (PALES_48941).
+
 ### `snippy/`
 Resources used for mutational resistome profiling with Snippy:
 - `GENES_POL.xlsx`: Curated list of 221 chromosomal genes involved in antibiotic resistance and natural ocurrying polymorphisms.
@@ -52,7 +62,7 @@ Resources used for mutational resistome profiling with Snippy:
 
 ### `resfinder/`
 Resources used for mutational resistome profiling with ResFinder:
-- `INTRINSIC_RESISTANCE_GENES.txt`: List of intrinsic resistance genes in *Pseudomonas aeruginosa*.
+- `INTRINSIC_PAER_GENES.txt`: List of intrinsic resistance genes in *Pseudomonas aeruginosa*.
 
 ---
 
